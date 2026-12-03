@@ -17,7 +17,7 @@ This folder is **the protocol that produced the reported results, and its result
 | `06_Consensus_Ex32` | Redock a selected set at exhaustiveness 32, two engines | 663 scored, 483 in site with both; poses reused in step 08 |
 | `07_Pool_And_PLIP_Calibration` | Build the 2,004-molecule pool, calibrate PLIP on controls | Only the Arg166/Lys164 salt bridge enriches actives |
 | `08_Tiers_Redock_And_Final_Ranking` | Tier, redock, check stability, rescore, rank | **274 pose-stable molecules ranked** |
-| `09_Final_Results` | The result lists, collected | The ranked 274, the tiered 2,004, the 459 |
+| `09_Final_Results` | The result lists, collected | The ranked 274, the tiered 2,004, the 459, plus `figures/` with the four compounds' 2D structures and interaction map |
 | `10_MD` | 100 ns duplicate MD, 5 systems | All stable; MPB1 the most rigidly held ligand |
 | `11_FEP` | Free-energy perturbation, 20 lambda windows | OMTS +22.71, MPB1 +14.31 kcal/mol (ranking only) |
 | `12_MMGBSA` | MM-GBSA binding energy over each trajectory | OMTS −53.64, MPB4 −48.88, MPB1 −40.04 kcal/mol |
@@ -33,6 +33,7 @@ Each folder has a `STEP_INFO.md` saying what the step did and what its results m
 | `10_MD/MD_plots_R1_R2/` | Figures 1–9 |
 | `11_FEP/FEP_plots/` | Figures 10–11 |
 | `12_MMGBSA/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
+| `09_Final_Results/figures/` | 2D structures and the PLIP interaction map of the four final compounds |
 
 ## The four compounds taken to simulation
 
