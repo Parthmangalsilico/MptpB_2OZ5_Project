@@ -37,10 +37,11 @@ Each folder has a `STEP_INFO.md` saying what the step did and what its results m
 
 | | |
 |---|---|
-| `MptpB_2OZ5_Project_Report.docx` | The full written report: methods, results, discussion, 16 tables, 11 figures |
+| `MptpB_2OZ5_Project_Report.docx` | The full written report: methods, results, discussion, 18 tables, 14 figures |
+| `workflow_diagram.png` | The twelve stages of the protocol on one page — Figure 1 of the report |
 | `09_Final_Results/Output/final_ranked_stable_molecules.csv` | The 274 ranked molecules — the output of the screen |
-| `10_MD/Output/MD_plots_R1_R2/` | Figures 1–9 |
-| `11_FEP/Output/FEP_plots/` | Figures 10–11 |
+| `10_MD/Output/MD_plots_R1_R2/` | Figures 2–10 |
+| `11_FEP/Output/FEP_plots/` | Figures 11–12 |
 | `12_MMGBSA/Output/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
 | `09_Final_Results/Output/figures/` | 2D structures and the PyMOL binding-site renders of the four final compounds |
 

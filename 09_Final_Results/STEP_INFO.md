@@ -10,8 +10,8 @@ The ranked 274, the 2,004-molecule pool with tiers, the 459 molecules that beat 
 
 ## Output/figures/
 
-- `compound_2d_structures.png` — the four final compounds, drawn from the protomer forms that were docked and simulated. **Figure 12** of the report.
-- `plip_binding_site_images.png` — each compound in the catalytic site in its exhaustiveness-32 Vina pose, rendered in PyMOL, with every PLIP interaction drawn as a dashed line between the atoms it was measured on. **Figure 13** of the report.
+- `compound_2d_structures.png` — the four final compounds, drawn from the protomer forms that were docked and simulated. **Figure 13** of the report.
+- `plip_binding_site_images.png` — each compound in the catalytic site in its exhaustiveness-32 Vina pose, rendered in PyMOL, with every PLIP interaction drawn as a dashed line between the atoms it was measured on. **Figure 14** of the report.
 - `plip_site_MPB1_vina.png` … `plip_site_MPB4_vina.png` — the same four renders as separate full-resolution panels.
 - `plip_interaction_map.png` — a supplementary summary: all four compounds against every residue they touch, on one axis. Not in the report.
 
