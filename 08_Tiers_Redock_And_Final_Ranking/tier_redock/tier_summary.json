@@ -1,0 +1,10 @@
+{
+  "pool": 2004,
+  "tier1": 459,
+  "tier2": 122,
+  "tier3": 1423,
+  "tier1_already_docked": 333,
+  "tier2_already_docked": 16,
+  "to_redock_new": 232,
+  "tier12_total": 581
+}

@@ -1,0 +1,5 @@
+score,actives,random_library,AUC,CI95
+Vina ex8 (first screen),65,100,0.863,"[0.8, 0.92]"
+"Vina ex8 (first screen), size-corrected",65,100,0.584,"[0.49, 0.68]"
+Vina ex32,65,100,0.867,"[0.81, 0.92]"
+"Vina ex32, size-corrected",65,100,0.58,"[0.48, 0.68]"

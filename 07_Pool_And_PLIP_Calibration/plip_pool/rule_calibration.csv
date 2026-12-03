@@ -1,0 +1,13 @@
+rule,share_actives,share_random,enrichment_actives_vs_random,share_pool,n_pool_passing
+R1 any polar contact with P-loop 160-166,0.82,0.82,1.0,0.75,1502
+R2 salt bridge to Arg166 or Lys164,0.33,0.14,2.38,0.08,163
+"R3 polar contact with Lys164, Asp165 or Arg166",0.82,0.82,1.0,0.75,1499
+R4 pi / cation-pi contact with Lys164 or Arg166,0.31,0.3,1.03,0.33,671
+R5 polar contacts with >=2 of the 6 OMTS polar residues,0.46,0.47,0.98,0.37,736
+R6 polar contacts with >=3 of the 6 OMTS polar residues,0.31,0.24,1.3,0.15,301
+R7 contacts with >=50% of all OMTS contact residues,0.29,0.18,1.61,0.26,527
+R8 contacts with >=60% of all OMTS contact residues,0.04,0.02,2.63,0.04,85
+R9 contacts Cys160,0.01,0.0,,0.01,12
+R10 R2 or R4 (ionic / pi contact to Lys164-Arg166),0.51,0.39,1.32,0.39,779
+R11 R3 and R7,0.26,0.17,1.58,0.21,430
+R12 R10 or R6,0.6,0.5,1.2,0.45,900

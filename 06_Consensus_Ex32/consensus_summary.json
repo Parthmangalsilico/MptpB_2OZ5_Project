@@ -1,0 +1,16 @@
+{
+  "ligands_docked_vina32": 663,
+  "in_site_fraction_vina32": 0.834,
+  "in_site_fraction_vinardo32": 0.599,
+  "convergence_n": 661,
+  "ex32_minus_ex8_site_affinity_mean": -0.01,
+  "ex8_vs_ex32_spearman": 0.992,
+  "pose_rmsd_ex8_vs_ex32_median_A": 0.07,
+  "pose_share_rmsd_lt_2A": 0.902,
+  "vina_vs_vinardo_spearman": 0.679,
+  "pose_rmsd_vina_vs_vinardo_median_A": 2.27,
+  "pose_share_engines_rmsd_lt_2A": 0.465,
+  "top_pool_with_both_engines_in_site": 483,
+  "top_pool_pose_stable": 280,
+  "shortlist_top100_consensus_and_stable": 52
+}

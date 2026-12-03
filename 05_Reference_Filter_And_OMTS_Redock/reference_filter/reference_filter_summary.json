@@ -1,0 +1,40 @@
+{
+  "cutoff_kcal_per_mol": -9.93,
+  "omts_docked_best_per_start": [
+    -10.16,
+    -10.13,
+    -9.93,
+    -9.81,
+    -9.63
+  ],
+  "omts_crystal_pose_scored_vina": -9.471,
+  "omts_crystal_pose_relaxed_vina": -9.664,
+  "omts_crystal_pose_relaxed_rmsd_A": 0.19,
+  "omts_crystal_pose_vinardo": -6.892,
+  "omts_crystal_pose_gnina_cnn_affinity": 7.711,
+  "omts_crystal_pose_gnina_cnn_score": 0.936,
+  "library_entries": 12657,
+  "molecules_with_site_pose": 8886,
+  "molecules_passing": 459,
+  "share_of_molecules_with_site_pose_pct": 5.2,
+  "passing_median_heavy_atoms": 32.0,
+  "all_median_heavy_atoms": 24.0,
+  "passing_by_heavy_atoms": {
+    "1-25": 11,
+    "26-30": 149,
+    "31-35": 215,
+    "36-40": 75,
+    "41-200": 9
+  },
+  "passing_in_earlier_497_pool": 331,
+  "earlier_497_pool_passing_share_pct": 66.6,
+  "pool_molecules_in_site_found": 497,
+  "passing_not_in_earlier_pool": 128,
+  "shortlist52_passing": 52,
+  "final8_passing": 8,
+  "borderline_within_0.3_of_cutoff": 197,
+  "median_size_matched_percentile_of_passing": 91.4,
+  "passing_with_size_matched_percentile_ge_75": 393,
+  "passing_with_cLogP_gt_5.5": 148,
+  "passing_anionic": 212
+}

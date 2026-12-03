@@ -1,0 +1,38 @@
+# This file was created Wed Dec  2 09:22:45 2026
+# Created by:
+#                       :-) GROMACS - gmx bar, 2023.3 (-:
+# 
+# Executable:   /usr/local/gromacs/bin/gmx
+# Data prefix:  /usr/local/gromacs
+# Working dir:  /home/gromacs1/SilicoScientia/parth_fep/ChemBL5171554/collected_mdps
+# Command line:
+#   gmx bar -f md0.xvg md10.xvg md11.xvg md12.xvg md13.xvg md14.xvg md15.xvg md16.xvg md17.xvg md18.xvg md19.xvg md1.xvg md20.xvg md2.xvg md3.xvg md4.xvg md5.xvg md6.xvg md7.xvg md8.xvg md9.xvg -o -oi
+# gmx bar is part of G R O M A C S:
+#
+# Green Red Orange Magenta Azure Cyan Skyblue
+#
+@    title "Free energy integral"
+@    xaxis  label "\xl\f{}"
+@    yaxis  label "\xD\f{}G (kT)"
+@TYPE xy
+     0  0.00
+     1  1.29
+     2  2.44
+     3  3.59
+     4  4.61
+     5  5.82
+     6  7.07
+     7  8.65
+     8 10.80
+     9 12.97
+    10 15.15
+    11 17.66
+    12 19.92
+    13 21.94
+    14 24.31
+    15 25.37
+    16 23.88
+    17 21.49
+    18 18.26
+    19 15.25
+    20 14.58

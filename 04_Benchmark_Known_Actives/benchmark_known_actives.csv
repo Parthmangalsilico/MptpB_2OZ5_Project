@@ -1,0 +1,5 @@
+metric,actives,library,AUC,EF1,EF5,size_matched_AUC,n_matched
+best affinity (any pose),69,8941,0.809,2.9,5.5,0.652,64
+best in-site affinity,68,8886,0.812,1.5,6.5,0.656,63
+"ligand efficiency, in-site (-score/heavy)",68,8886,0.309,0.0,0.0,0.613,63
+size-corrected in-site residual,68,8886,0.531,0.0,2.4,0.639,63

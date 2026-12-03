@@ -1,0 +1,11 @@
+{
+  "ligand_entries_library": 12657,
+  "molecules_library": 8941,
+  "molecules_with_site_pose": 8886,
+  "controls_entries": 115,
+  "controls_molecules": 69,
+  "size_fit_site_affinity = -0.172*heavy + -4.09": -0.791,
+  "actives_median_heavy": 33.0,
+  "library_median_heavy": 24.0,
+  "actives_in_site_fraction_molecules": 0.986
+}

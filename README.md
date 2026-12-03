@@ -1,0 +1,75 @@
+# MptpB (2OZ5) — final protocol
+
+
+Structure-based virtual screening of *Mycobacterium tuberculosis* MptpB (PDB 2OZ5, chain B) against a ChEMBL-only library, ending in 100 ns duplicate molecular dynamics and alchemical free-energy calculations on four candidates and the co-crystal ligand.
+
+This folder is **the protocol that produced the reported results, and its results only**. One folder per step, holding what that step produced. Inputs are not duplicated here: each step's input is the previous step's results, which are already in the folder above it. Nothing from the discarded or superseded work is included.
+
+## The twelve steps
+
+| Folder | What the step does | Result |
+|---|---|---|
+| `01_Library` | Build the screening library from ChEMBL | 8,942 molecules, 12,658 protomer entries; 69 actives held out |
+| `02_Receptor` | Prepare the receptor and the docking box | Repaired 2OZ5 chain B, Cys160 thiolate, 30 Å box on OMTS |
+| `03_Docking_Screen` | Dock the library with Vina, exhaustiveness 8 | 12,772 ligands docked; 8,886 molecules in the catalytic site |
+| `04_Benchmark_Known_Actives` | Check the screen against the held-out actives | Actives score better, but weakly once size is accounted for |
+| `05_Reference_Filter_And_OMTS_Redock` | Score the co-crystal ligand, keep what beats it | Cut-off −9.93 kcal/mol; 459 molecules pass |
+| `06_Consensus_Ex32` | Redock a selected set at exhaustiveness 32, two engines | 663 scored, 483 in site with both; poses reused in step 08 |
+| `07_Pool_And_PLIP_Calibration` | Build the 2,004-molecule pool, calibrate PLIP on controls | Only the Arg166/Lys164 salt bridge enriches actives |
+| `08_Tiers_Redock_And_Final_Ranking` | Tier, redock, check stability, rescore, rank | **274 pose-stable molecules ranked** |
+| `09_Final_Results` | The result lists, collected | The ranked 274, the tiered 2,004, the 459 |
+| `10_MD` | 100 ns duplicate MD, 5 systems | All stable; MPB1 the most rigidly held ligand |
+| `11_FEP` | Free-energy perturbation, 20 lambda windows | OMTS +22.71, MPB1 +14.31 kcal/mol (ranking only) |
+| `12_MMGBSA` | MM-GBSA binding energy over each trajectory | OMTS −53.64, MPB4 −48.88, MPB1 −40.04 kcal/mol |
+
+Each folder has a `STEP_INFO.md` saying what the step did and what its results mean.
+
+## Start here
+
+| | |
+|---|---|
+| `MptpB_2OZ5_Project_Report.docx` | The full written report: methods, results, discussion, 16 tables, 11 figures |
+| `09_Final_Results/final_ranked_stable_molecules.csv` | The 274 ranked molecules — the output of the screen |
+| `10_MD/MD_plots_R1_R2/` | Figures 1–9 |
+| `11_FEP/FEP_plots/` | Figures 10–11 |
+| `12_MMGBSA/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
+
+## The four compounds taken to simulation
+
+| Label | ChEMBL id | Consensus rank |
+|---|---|---|
+| OMTS | co-crystal ligand of 2OZ5 (residue 7XY) | reference |
+| MPB1 | CHEMBL1630914 | 2 |
+| MPB2 | CHEMBL5171554 | 8 |
+| MPB3 | CHEMBL3291054 | 20 |
+| MPB4 | CHEMBL3330934 | 22 |
+
+The MD output folders for MPB1 are named `results_ChemBL630914_*`, which is missing a digit. The compound is **CHEMBL1630914**; the FEP folder and every ranking file use the correct identifier.
+
+## What is deliberately not here
+
+Four folders of the full project are left out because their results are not part of the reported workflow:
+
+- **The discarded first docking run.** Its receptor had a rebuilt loop that blocked the OMTS pocket, and no known active docked in the catalytic site. The whole run was thrown away and repeated with the supervisor-repaired receptor, which is step 02 here.
+- **An earlier shortlist workflow** that produced 52 pose-stable molecules and 8 final candidates: a GNINA rescoring pass, a stereoisomer and protomer expansion, and a PLIP analysis of the 8. It was superseded by the pool-based workflow of steps 07 and 08, whose 274-molecule ranking contains all of those molecules. For the same reason `molecules_refined.csv` is left out of `09_Final_Results`.
+
+Both are preserved in the full project at `../PROJECT_BY_STEP/`, together with every step's inputs, the scripts that produced each result, and the per-step input/output documentation.
+
+## Some bulk data is zipped
+
+Four archives carry data that is large but compresses well. Unzip in place to use them; `py -3 ../PROJECT_BY_STEP/pack_bulk_for_github.py --unpack` does the same thing for the full project.
+
+- `01_Library/final_library_3d_mmff94.sdf.zip` — the 3D library (44 MB unpacked)
+- `06_Consensus_Ex32/vina32_out.zip`, `vinardo32_out.zip` — the exhaustiveness-32 poses (17 MB each)
+- `10_MD/dccm_raw_matrices.zip` — raw DCCM matrices of all ten runs (79 MB)
+- `11_FEP/lambda_dhdl_xvg.zip` — raw dH/dlambda of all five systems (50 MB)
+
+The `finalenergy.txt` files the FEP numbers come from are left unpacked in each system folder.
+
+## How to read the results
+
+- Docking scores are not binding energies. Vina scores grow with molecule size, so size-corrected scores are reported alongside the raw ones.
+- The Cys160 thiolate is a modelling assumption and should be confirmed.
+- Redocking OMTS never reproduced the crystal pose within 2 Å, so single-pose accuracy is limited; the ranking is more trustworthy than any individual pose.
+- The FEP totals are reported as a ranking. The sign convention of the run is unconfirmed, so the absolute values should not be quoted as binding free energies.
+- The final list is a ranked set of candidates for experimental follow-up, not evidence of binding.

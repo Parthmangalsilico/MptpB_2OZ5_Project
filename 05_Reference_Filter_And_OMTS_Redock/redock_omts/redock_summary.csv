@@ -1,0 +1,5 @@
+condition,starts,top1_median_A,top1_best_A,top1_within_2A,best_of_9_median_A,best_of_9_within_2A,best_of_9_within_3A,top1_score_median,rank_of_best_pose_median
+gnina8,5,3.13,2.86,0,2.09,2,5,-10.05,3.0
+vina32,5,6.37,6.3,0,2.11,1,5,-9.81,4.0
+vina8,5,6.3,2.38,0,2.04,2,5,-9.93,4.0
+vinardo32,5,2.78,2.29,0,2.5,0,5,-7.81,3.0

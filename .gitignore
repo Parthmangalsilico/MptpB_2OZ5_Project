@@ -1,0 +1,10 @@
+# Windows / macOS folder metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Word lock files, created while a document is open
+~$*.docx
+
+__pycache__/
+*.pyc

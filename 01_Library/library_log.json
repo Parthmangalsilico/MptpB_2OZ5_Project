@@ -1,0 +1,41 @@
+{
+  "raw_rows_chembl_antimycobacterial": 60488,
+  "rows_with_smiles_and_value_chembl_antimycobacterial": 60488,
+  "raw_rows_chembl_phosphatase_inhibitors": 298,
+  "rows_with_smiles_and_value_chembl_phosphatase_inhibitors": 298,
+  "raw_rows_chembl_mptpb_actives": 107,
+  "rows_with_smiles_and_value_chembl_mptpb_actives": 107,
+  "unique_chembl_ids_all": 32899,
+  "standardisation_status": {
+    "ok": 32702,
+    "element": 195,
+    "error": 2
+  },
+  "unique_after_inchikey_dedupe": 32579,
+  "mptpb_actives_unique": 69,
+  "screening_pool_unique": 32510,
+  "pool_by_source": {
+    "chembl_antimycobacterial": 32438,
+    "chembl_phosphatase_inhibitors": 195
+  },
+  "stage3_fail_counts_independent": {
+    "lipinski_veber_gt1_violation": 4009,
+    "TPSA_gt_160": 1464,
+    "PAINS": 3320,
+    "Brenk": 17670
+  },
+  "stage3_2d_survivors": 12721,
+  "survivor_protomer_entries": 18612,
+  "protomer_charge_distribution": {
+    "-5": 8,
+    "-4": 47,
+    "-3": 96,
+    "-2": 523,
+    "-1": 3759,
+    "0": 10996,
+    "1": 2780,
+    "2": 362,
+    "3": 38,
+    "4": 3
+  }
+}

@@ -1,0 +1,6 @@
+score,actives,random_library,AUC,AUC_95CI
+site_aff_vina32,65,100,0.867,"[0.81, 0.92]"
+site_aff_vinardo32,62,98,0.878,"[0.82, 0.93]"
+"consensus (mean z, Vina32 + Vinardo32)",65,100,0.888,"[0.83, 0.94]"
+size-corrected Vina32,65,100,0.58,"[0.48, 0.68]"
+size-corrected Vinardo32,62,98,0.689,"[0.6, 0.78]"

@@ -1,0 +1,30 @@
+{
+  "start_superset_lipinski_tpsa_pains_pass": 25158,
+  "after_brenk_with_5_exemptions": 13218,
+  "after_HIA_and_hERG_cuts": 8942,
+  "final_molecules": 8942,
+  "final_phosphatase_set_molecules": 68,
+  "final_flag_dili": 7247,
+  "final_flag_pgp": 1831,
+  "final_both_flags_clear": 1656,
+  "protomer_entries": 12658,
+  "protomer_charge_distribution": {
+    "-5": 8,
+    "-4": 51,
+    "-3": 121,
+    "-2": 680,
+    "-1": 3517,
+    "0": 7470,
+    "1": 758,
+    "2": 53
+  },
+  "library_3d_status": {
+    "ok": 12657,
+    "embed_fail": 1
+  },
+  "library_entries_with_undefined_stereocentres": 3720,
+  "actives_3d_status": {
+    "ok": 115
+  },
+  "actives_entries_with_undefined_stereocentres": 41
+}

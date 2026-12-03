@@ -1,0 +1,27 @@
+{
+  "tier12_molecules": 581,
+  "reused_from_earlier_run": 349,
+  "newly_docked": 232,
+  "new_with_vina32": 232,
+  "new_with_vinardo32": 225,
+  "molecules_both_engines_in_site": 560,
+  "pose_stable": 274,
+  "pose_stable_and_both_in_site": 274,
+  "pose_stable_by_tier": {
+    "1": 210,
+    "2": 64
+  },
+  "both_in_site_by_tier": {
+    "1": 439,
+    "2": 121
+  },
+  "top100_consensus_pose_stable": 51,
+  "control_means": {
+    "site_aff_vina32": -8.62,
+    "site_aff_vinardo32": -6.167
+  },
+  "control_sds": {
+    "site_aff_vina32": 1.28,
+    "site_aff_vinardo32": 1.112
+  }
+}
