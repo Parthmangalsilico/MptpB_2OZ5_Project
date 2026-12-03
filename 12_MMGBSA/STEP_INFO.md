@@ -2,7 +2,7 @@
 
 **End-point binding free energy of each simulated complex, by MM-GBSA over the production trajectory.**
 
-## Results in this folder
+## What this step produced
 
 `MD_MMGBSA_Table.docx` is the result: Table 1 gives the full energy decomposition for each of the ten runs, Table 2 the mean of the two replicates per compound with the spread between them.
 

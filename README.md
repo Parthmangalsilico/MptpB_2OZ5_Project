@@ -3,7 +3,16 @@
 
 Structure-based virtual screening of *Mycobacterium tuberculosis* MptpB (PDB 2OZ5, chain B) against a ChEMBL-only library, ending in 100 ns duplicate molecular dynamics and alchemical free-energy calculations on four candidates and the co-crystal ligand.
 
-This folder is **the protocol that produced the reported results, and its results only**. One folder per step, holding what that step produced. Inputs are not duplicated here: each step's input is the previous step's results, which are already in the folder above it. Nothing from the discarded or superseded work is included.
+This folder is **the protocol that produced the reported results**. One folder per step, each with the data that went in and the data that came out:
+
+```
+<step>/
+    STEP_INFO.md   what the step did and what its results mean
+    Input/         the data the step consumed, with a README.md saying where each file came from
+    Output/        the data the step produced
+```
+
+Where a step's input is an earlier step's output, the file is copied in, so every step stands on its own. Nothing from the discarded or superseded work is included, and no code: the scripts live with the full project.
 
 ## The twelve steps
 
@@ -29,11 +38,11 @@ Each folder has a `STEP_INFO.md` saying what the step did and what its results m
 | | |
 |---|---|
 | `MptpB_2OZ5_Project_Report.docx` | The full written report: methods, results, discussion, 16 tables, 11 figures |
-| `09_Final_Results/final_ranked_stable_molecules.csv` | The 274 ranked molecules — the output of the screen |
-| `10_MD/MD_plots_R1_R2/` | Figures 1–9 |
-| `11_FEP/FEP_plots/` | Figures 10–11 |
-| `12_MMGBSA/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
-| `09_Final_Results/figures/` | 2D structures and the PyMOL binding-site renders of the four final compounds |
+| `09_Final_Results/Output/final_ranked_stable_molecules.csv` | The 274 ranked molecules — the output of the screen |
+| `10_MD/Output/MD_plots_R1_R2/` | Figures 1–9 |
+| `11_FEP/Output/FEP_plots/` | Figures 10–11 |
+| `12_MMGBSA/Output/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
+| `09_Final_Results/Output/figures/` | 2D structures and the PyMOL binding-site renders of the four final compounds |
 
 ## The four compounds taken to simulation
 
@@ -58,12 +67,16 @@ Both are preserved in the full project at `../PROJECT_BY_STEP/`, together with e
 
 ## Some bulk data is zipped
 
-Four archives carry data that is large but compresses well. Unzip in place to use them; `py -3 ../PROJECT_BY_STEP/pack_bulk_for_github.py --unpack` does the same thing for the full project.
+Eight archives carry data that is large but compresses well. Unzip each in place to use it.
 
-- `01_Library/final_library_3d_mmff94.sdf.zip` — the 3D library (44 MB unpacked)
-- `06_Consensus_Ex32/vina32_out.zip`, `vinardo32_out.zip` — the exhaustiveness-32 poses (17 MB each)
-- `10_MD/dccm_raw_matrices.zip` — raw DCCM matrices of all ten runs (79 MB)
-- `11_FEP/lambda_dhdl_xvg.zip` — raw dH/dlambda of all five systems (50 MB)
+| Archive | Contents | Unpacked |
+|---|---|---|
+| `01_Library/Output/final_library_3d_mmff94.sdf.zip` | the 3D library, 12,658 protomer entries | 44 MB |
+| `03_Docking_Screen/Input/final_library_3d_mmff94.sdf.zip` | the same library, as docked | 44 MB |
+| `06_Consensus_Ex32/Output/vina32_out.zip`, `vinardo32_out.zip` | the exhaustiveness-32 poses | 17 MB each |
+| `08_Tiers_Redock_And_Final_Ranking/Input/vina32_out.zip`, `vinardo32_out.zip` | the same poses, as reused | 17 MB each |
+| `10_MD/Output/dccm_raw_matrices.zip` | raw DCCM matrices of all ten runs | 79 MB |
+| `11_FEP/Output/lambda_dhdl_xvg.zip` | raw dH/dlambda of all five systems | 50 MB |
 
 The `finalenergy.txt` files the FEP numbers come from are left unpacked in each system folder.
 

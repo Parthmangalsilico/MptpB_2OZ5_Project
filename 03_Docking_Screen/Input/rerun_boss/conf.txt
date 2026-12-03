@@ -1,0 +1,12 @@
+# Screen with the boss-prepared receptor (PtpB_2OZ5_chainB_repaired_holo, protonated pH 7.4, Cys160 thiolate)
+# Box centred on proximal OMTS (catalytic site); validated: 9/14 known actives best pose in site, 14/14 within 9 poses
+receptor = Vina/rec_boss.pdbqt
+center_x = 43.604
+center_y = 78.123
+center_z = 7.693
+size_x = 30
+size_y = 30
+size_z = 30
+exhaustiveness = 8
+num_modes = 9
+energy_range = 5
