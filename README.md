@@ -50,7 +50,7 @@ The MD output folders for MPB1 are named `results_ChemBL630914_*`, which is miss
 
 Four folders of the full project are left out because their results are not part of the reported workflow:
 
-- **The discarded first docking run.** Its receptor had a rebuilt loop that blocked the OMTS pocket, and no known active docked in the catalytic site. The whole run was thrown away and repeated with the supervisor-repaired receptor, which is step 02 here.
+- **The discarded first docking run.** Its receptor had a rebuilt loop that blocked the OMTS pocket, and no known active docked in the catalytic site. The whole run was thrown away and repeated with the repaired receptor, which is step 02 here.
 - **An earlier shortlist workflow** that produced 52 pose-stable molecules and 8 final candidates: a GNINA rescoring pass, a stereoisomer and protomer expansion, and a PLIP analysis of the 8. It was superseded by the pool-based workflow of steps 07 and 08, whose 274-molecule ranking contains all of those molecules. For the same reason `molecules_refined.csv` is left out of `09_Final_Results`.
 
 Both are preserved in the full project at `../PROJECT_BY_STEP/`, together with every step's inputs, the scripts that produced each result, and the per-step input/output documentation.
