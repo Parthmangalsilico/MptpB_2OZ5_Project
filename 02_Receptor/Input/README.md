@@ -1,6 +1,6 @@
 # 02_Receptor — Input
 
-The repaired receptor was supplied by the supervisor and is the only external input to this step.
+The repaired receptor was supplied externally and is the only external input to this step. Its missing residues were rebuilt with MODELLER 10.8, recorded in the `REMARK` lines of the PDB file.
 
 | File or folder | Where it comes from |
 |---|---|
