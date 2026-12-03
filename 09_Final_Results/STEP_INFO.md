@@ -10,8 +10,10 @@ The ranked 274, the 2,004-molecule pool with tiers, the 459 molecules that beat 
 
 ## figures/
 
-- `compound_2d_structures.png` — the four final compounds, drawn from the protomer forms that were docked and simulated. Figure 12 of the report.
-- `plip_interaction_map.png` — which receptor residue each compound contacts and by what kind of interaction, from PLIP on the exhaustiveness-32 poses. Filled markers are contacts seen in both the Vina and the Vinardo pose, open markers in one only. Figure 13 of the report.
+- `compound_2d_structures.png` — the four final compounds, drawn from the protomer forms that were docked and simulated. **Figure 12** of the report.
+- `plip_binding_site_images.png` — each compound in the catalytic site in its exhaustiveness-32 Vina pose, rendered in PyMOL, with every PLIP interaction drawn as a dashed line between the atoms it was measured on. **Figure 13** of the report.
+- `plip_site_MPB1_vina.png` … `plip_site_MPB4_vina.png` — the same four renders as separate full-resolution panels.
+- `plip_interaction_map.png` — a supplementary summary: all four compounds against every residue they touch, on one axis. Not in the report.
 
 Phe161 and Arg166 are the only two residues contacted by all four compounds, and the Arg166 contact is a hydrogen bond in every one. Both lie in the catalytic P-loop.
 

@@ -33,7 +33,7 @@ Each folder has a `STEP_INFO.md` saying what the step did and what its results m
 | `10_MD/MD_plots_R1_R2/` | Figures 1–9 |
 | `11_FEP/FEP_plots/` | Figures 10–11 |
 | `12_MMGBSA/MD_MMGBSA_Table.docx` | The MM-GBSA tables |
-| `09_Final_Results/figures/` | 2D structures and the PLIP interaction map of the four final compounds |
+| `09_Final_Results/figures/` | 2D structures and the PyMOL binding-site renders of the four final compounds |
 
 ## The four compounds taken to simulation
 
